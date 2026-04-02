@@ -1,0 +1,46 @@
+year: 2025
+startday: 121
+endday: 155
+path_viirs: ../VIIRS/python_download_sat_data/data-ingest/viirs_data/20220627/
+wrf_file: ../WRF_CHEM_Africa_2024_setup_traceback/WRF/run/wrfinput_d01
+path_out: ../VIIRS/viirs_txt_data/
+path_bufr: ../viirs_manager/aod_2bufr_shimaCompile/run_gmao
+doplot: false
+prefix: AERDB_L2_VIIRS_SNPP.A
+prefixdt: AERDT_L2_VIIRS_SNPP.A
+month_list:
+- '06'
+hour_list:
+- '12'
+days:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+- '20'
+- '21'
+- '22'
+- '23'
+- '24'
+- '25'
+- '26'
+- '27'
+- '28'
+- '29'
+- '30'
+- '31'
